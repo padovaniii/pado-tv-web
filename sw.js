@@ -9,7 +9,7 @@
  * - Todo o resto (cross-origin: Supabase, cors-proxy, streams,
  *   posters; e qualquer não-GET) passa direto, sem cache.
  */
-const CACHE = "pado-tv-shell-v2";
+const CACHE = "pado-tv-shell-v3";
 const STATIC_RE = /\.(?:js|css|png|ico|svg|woff2?|webmanifest)$/;
 
 self.addEventListener("install", (event) => {
